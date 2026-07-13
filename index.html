@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALMA | ألما - الأناقة الصيفية المثالية</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="اكتشف تشكيلة ألما الصيفية الجديدة. انصومبل صيفي عصري، مريح وبجودة عالية. اطلب الآن واستمتع بعروضنا الحصرية.">
+    
+    <!-- External Resources -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+      <!-- Meta Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1746271526392405'); fbq('track', 'PageView');</script><noscript> <img height="1" width="1" src="https://www.facebook.com/tr?id=1746271526392405&ev=PageView&noscript=1"/></noscript><!-- End Meta Pixel Code -->
+</head>
+<body>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo-wrapper">
+                <img src="alma_monogram_transparent (1).jpg" alt="ALMA Logo" class="logo">
+                <div class="logo-text">ALMA <span>ألما</span></div>
+            </div>
+            <div class="nav-actions">
+                <div class="cart-trigger" onclick="openOrderModal()">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cartCount" class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content animate__animated animate__fadeInRight">
+                <span class="badge">تشكيلة صيف 2026</span>
+                <h1>ستايل صيفي <span class="highlight">هبال!</span></h1>
+                <p class="hero-desc">الانصومبل اللي راهو داير حالة. تصميم يجمع بين الراحة التامة والأناقة العصرية التي تليق بك.</p>
+                
+                <div class="features-minimal">
+                    <div class="f-item"><i class="fas fa-check-circle"></i> جودة ممتازة</div>
+                    <div class="f-item"><i class="fas fa-check-circle"></i> قماش مريح</div>
+                    <div class="f-item"><i class="fas fa-check-circle"></i> تصميم عصري</div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#products" class="btn btn-primary">اكتشف المجموعة</a>
+                    <div class="stock-info">
+                        <i class="fas fa-bolt"></i> الكمية محدودة جداً!
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper animate__animated animate__fadeInLeft">
+                <div class="image-bg-blob"></div>
+                <img src="design.png" alt="ALMA Summer Set" class="hero-main-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container trust-grid">
+            <div class="trust-item">
+                <i class="fas fa-shipping-fast"></i>
+                <div>
+                    <h4>توصيل سريع</h4>
+                    <p>لكل الولايات</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-hand-holding-usd"></i>
+                <div>
+                    <h4>الدفع عند الاستلام</h4>
+                    <p>آمن 100%</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-medal"></i>
+                <div>
+                    <h4>ضمان الجودة</h4>
+                    <p>أفضل الأقمشة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">اختر لونك المفضل</h2>
+                <p>تشكيلة متنوعة تناسب ذوقك الرفيع</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- White Product -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="360934c7da397f38f1d29e130f7561c5.jpg" alt="White Set">
+                        <span class="p-tag">الأكثر طلباً</span>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="p-name">أبيض ناصع</h3>
+                        <div class="p-price">6200 <span>دج</span></div>
+                        <div class="size-selector" data-product="أبيض">
+                            <label>المقاس:</label>
+                            <div class="size-options">
+                                <button class="size-btn" onclick="selectSize(this)">S</button>
+                                <button class="size-btn" onclick="selectSize(this)">M</button>
+                                <button class="size-btn" onclick="selectSize(this)">L</button>
+                                <button class="size-btn" onclick="selectSize(this)">XL</button>
+                                <button class="size-btn" onclick="selectSize(this)">XXL</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-add" onclick="addToCart(this)">
+                            <i class="fas fa-cart-plus"></i> إضافة للسلة
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Black Product -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="360934c7da397f38f1d29e130f7561c5.jpg" alt="Black Set">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="p-name">أسود ملكي</h3>
+                        <div class="p-price">6200 <span>دج</span></div>
+                        <div class="size-selector" data-product="أسود">
+                            <label>المقاس:</label>
+                            <div class="size-options">
+                                <button class="size-btn" onclick="selectSize(this)">S</button>
+                                <button class="size-btn" onclick="selectSize(this)">M</button>
+                                <button class="size-btn" onclick="selectSize(this)">L</button>
+                                <button class="size-btn" onclick="selectSize(this)">XL</button>
+                                <button class="size-btn" onclick="selectSize(this)">XXL</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-add" onclick="addToCart(this)">
+                            <i class="fas fa-cart-plus"></i> إضافة للسلة
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Green Product -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="360934c7da397f38f1d29e130f7561c5.jpg" alt="Green Set">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="p-name">أخضر جذاب</h3>
+                        <div class="p-price">6200 <span>دج</span></div>
+                        <div class="size-selector" data-product="أخضر">
+                            <label>المقاس:</label>
+                            <div class="size-options">
+                                <button class="size-btn" onclick="selectSize(this)">S</button>
+                                <button class="size-btn" onclick="selectSize(this)">M</button>
+                                <button class="size-btn" onclick="selectSize(this)">L</button>
+                                <button class="size-btn" onclick="selectSize(this)">XL</button>
+                                <button class="size-btn" onclick="selectSize(this)">XXL</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-add" onclick="addToCart(this)">
+                            <i class="fas fa-cart-plus"></i> إضافة للسلة
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Section -->
+    <section class="offer-section">
+        <div class="container">
+            <div class="offer-card">
+                <div class="offer-info">
+                    <h2>عرض التوفير المذهل! 🎁</h2>
+                    <p>احصل على قطعتين بسعر خيالي</p>
+                    <div class="offer-price">12,000 دج <span>بدلاً من 12,400 دج</span></div>
+                    <button class="btn btn-white" onclick="openOrderModal()">اطلب العرض الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h3>ALMA</h3>
+                <p>أناقتك هي أولويتنا</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/abderhman_be/?__pwa=1"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">© 2026 ألما | جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <div class="floating-actions">
+        <a href="https://wa.me/213659097655" class="wa-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span>تواصل معنا</span>
+        </a>
+        <button id="floatingCart" class="cart-btn-float" onclick="openOrderModal()">
+            <i class="fas fa-shopping-basket"></i>
+            <span id="floatCount">0</span>
+        </button>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-dialog">
+            <div class="modal-content-wrapper">
+                <div class="modal-header">
+                    <h3>تأكيد الطلب</h3>
+                    <button class="close-modal" onclick="closeModal()">&times;</button>
+                </div>
+                
+                <div class="modal-body">
+                    <div id="cartItemsList" class="cart-summary-list">
+                        <!-- Items will be injected here -->
+                    </div>
+
+                    <div class="order-summary-box">
+                        <div class="summary-row">
+                            <span>سعر المنتجات:</span>
+                            <span id="productTotal">0 دج</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>تكلفة التوصيل:</span>
+                            <span id="deliveryCost">0 دج</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>الإجمالي الكلي:</span>
+                            <span id="grandTotal">0 دج</span>
+                        </div>
+                    </div>
+
+                    <form id="orderForm" onsubmit="handleOrderSubmit(event)" class="checkout-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> الاسم الكامل *</label>
+                                <input type="text" id="fullName" required placeholder="مثال: محمد أحمد">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-phone"></i> رقم الهاتف *</label>
+                                <input type="tel" id="phone" required placeholder="05 / 06 / 07XXXXXXXX">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-map-marker-alt"></i> الولاية *</label>
+                                <select id="wilaya" required onchange="updateBaladiyas()">
+                                    <option value="">اختر الولاية</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-city"></i> البلدية *</label>
+                                <select id="baladiya" required>
+                                    <option value="">اختر البلدية</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label><i class="fas fa-home"></i> العنوان بالتفصيل *</label>
+                            <textarea id="address" rows="2" required placeholder="رقم المنزل، اسم الشارع..."></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <label><i class="fas fa-truck"></i> خيار التوصيل *</label>
+                            <div class="delivery-options">
+                                <label class="delivery-card">
+                                    <input type="radio" name="delivery" value="500" required onchange="updateDeliveryCost()">
+                                    <div class="d-info">
+                                        <span class="d-title">توصيل للمكتب</span>
+                                        <span class="d-price">500 دج</span>
+                                    </div>
+                                </label>
+                                <label class="delivery-card">
+                                    <input type="radio" name="delivery" value="800" onchange="updateDeliveryCost()">
+                                    <div class="d-info">
+                                        <span class="d-title">توصيل للمنزل</span>
+                                        <span class="d-price">800 دج</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-submit" id="submitBtn">
+                            <i class="fas fa-check-circle"></i> تأكيد الطلب الآن
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
